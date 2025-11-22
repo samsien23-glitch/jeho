@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ---------------- NAVBAR ---------------- -->
+<header>
+    <nav class="navbar">
+        <div class="logo">MATHIEU <span>CÉBASTIEN</span></div>
+
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ---------------- ACCUEIL ---------------- -->
+<section id="accueil" class="section accueil">
+    <div class="text-content">
+        <h1>Je suis <span id="ab">Cébastien</span>, Développeur en devenir passionné par le web et le design !</h1>
+        <a href="#projets" class="btn">Voir mes projets</a>
+    </div>
+
+    <div class="image-content">
+        <img src="deve.jpg" alt="Illustration développeur">
+    </div>
+</section>
+
+<!-- ---------------- A PROPOS ---------------- -->
+<section id="apropos" class="section apropos">
+    <h2>À propos</h2>
+
+    <div class="apropos-content">
+
+        <div class="text">
+            <p>Je m'appelle <strong id="ab">Mathieu</strong>, passionné par la création de sites web modernes et interactifs.</p>
+            <p>Je suis actuellement étudiant en <strong id="ab">développement web</strong> et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+            <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+
+            <a href="Ceb.pdf" class="btn">Télécharger mon CV</a>
+        </div>
+
+        <div class="photo">
+            <img src="Cebast.jpg" alt="Photo de profil">
+        </div>
+
+    </div>
+</section>
+
+<!-- ---------------- PROJETS ---------------- -->
+<section id="projets" class="section projets">
+    <h2>Mes Projets</h2>
+
+    <div class="projet-grid">
+
+        <div class="card">
+            <h3>mise en place d'un site sur l'économie</h3>
+            <p>#fintech    #finances</p>
+            <a href="#" class="btn">Voir</a>
+        </div>
+
+        <div class="card">
+            <h3>site permettant de collecter des données démographiques</h3>
+            <p>#statistique   #population </p>
+            <a href="#" class="btn">Voir</a>
+        </div>
+
+        <div class="card">
+            <h3>site recensant les accidents sur les principales routes de Port-au-Prince</h3>
+            <p>#données    #statistiques</p>
+            <a href="#" class="btn">Voir</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ---------------- COMPÉTENCES ---------------- -->
+<section id="competences" class="section competences">
+    <h2>Mes Compétences</h2>
+
+    <div class="skills-container">
+
+        <div class="skills-list">
+            <h3>Compétences clés</h3>
+
+            <div class="skill">
+                <span>Gestion de projet</span>
+                <div class="bar"><div style="width: 80%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Travailler en équipe</span>
+                <div class="bar"><div style="width: 90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Adaptabilité</span>
+                <div class="bar"><div style="width: 70%"></div></div>
+            </div>
+        </div>
+
+        <div class="skills-list">
+            <h3>Compétences informatiques</h3>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="bar"><div style="width: 95%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="bar"><div style="width: 85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="bar"><div style="width: 75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>VS Code</span>
+                <div class="bar"><div style="width: 90%"></div></div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ---------------- CONTACT ---------------- -->
+<section class="contact-section">
+        <h1>Vous avez un <span>projet en tête ?</span></h1>
+        <h2>N’hésitez pas à me <span>contacter</span></h2>
+
+        <form id="contactForm">
+            <div class="input-group">
+                <div class="field">
+                    <label for="prenom">Votre prénom</label>
+                    <input type="text" id="prenom" placeholder="Cébastien">
+                </div>
+
+                <div class="field">
+                    <label for="nom">Votre nom</label>
+                    <input type="text" id="nom" placeholder="Mathieu">
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="sujet">Votre sujet</label>
+                <input type="text" id="sujet" placeholder="Développement d'un site vitrine">
+            </div>
+
+            <div class="field">
+                <label for="message">Votre message</label>
+                <textarea id="message" placeholder="Écrire votre message ici..."></textarea>
+            </div>
+
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Designed by <span class="name">Cébastien Mathieu</span> with HTML CSS JS</p>
+        <p>Tous droits réservés - 2025</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
+
